@@ -1,0 +1,104 @@
+📉 Loan Status Prediction Using Machine Learning 📊
+📌 About the Project
+
+This project is a Loan Status Prediction system that uses machine learning to determine whether a loan application should be approved or rejected. It is built to automate decision-making and help financial institutions assess the creditworthiness of applicants using historical data.
+
+The dataset includes applicant details such as:
+
+Gender, Marital Status, Education
+
+Number of Dependents
+
+Employment Status
+
+Applicant & Co-applicant Income
+
+Loan Amount & Loan Term
+
+Credit History
+
+Property Area
+
+Loan Status (Approved / Not Approved)
+
+🛠️ Steps in the Project
+1️⃣ Dataset
+
+The dataset consists of loan applications with all relevant applicant and loan information.
+(Link: click here)
+
+2️⃣ Data Preprocessing
+
+Handling missing values
+
+Encoding categorical features
+
+Converting text labels into numeric form
+
+Ensuring consistency before model training
+
+3️⃣ Exploratory Data Analysis (EDA)
+
+Used visualizations such as count plots and distribution plots to understand:
+
+How education affects loan approval
+
+Impact of marital status
+
+Effect of income, credit history, and property area
+
+4️⃣ Splitting the Data
+
+Used train_test_split() to divide the data into training and testing sets.
+
+5️⃣ Model Used — Support Vector Machine (SVM)
+
+SVM classifier with a linear kernel
+
+Finds the best separating hyperplane between approved and rejected loan cases
+
+6️⃣ Training & Evaluation
+
+Trained the SVM model on training data
+
+Predicted outcomes on test data
+
+Compared predicted values with actual loan statuses
+
+Achieved good training & testing accuracy
+
+7️⃣ Saving the Model
+
+The trained model was saved using pickle (loan_status_model.pkl) so it can be reused without retraining.
+
+Instantly get a Loan Approved / Loan Not Approved result
+
+👉 Click here to check loan status
+
+🧠 Brief About SVM (Support Vector Machine)
+
+SVM is a supervised machine learning algorithm used for both classification and regression.
+
+Why SVM?
+
+Works well when data is not regularly distributed
+
+Less prone to overfitting
+
+Offers good generalization on small to medium datasets
+
+Performs extremely well for binary classification problems like this project
+
+SVM plots each data point in n-dimensional space (n = number of features) and finds the best hyperplane that separates the classes.
+
+✔️ Final Notes (Fresher-Friendly)
+
+As a fresher, this project helped me understand:
+
+How end-to-end ML pipelines work
+
+Data cleaning & encoding
+
+Training ML models like SVM
+
+Evaluating model performance
